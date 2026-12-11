@@ -1,0 +1,6 @@
+doc_a,doc_b,pair_type,both_sources_acquired,tfidf_english,sbert_multilingual
+GB_2023,GB_2024,policy_sequence_not_same_instrument,True,0.2875127490768855,0.984406798438801
+AU_2024,AU_2025,consultation_to_national_plan_not_legal_amendment,True,0.1570600824664618,0.8870452886077889
+CL_2024,CL_2025,versions_of_same_pending_bill,True,,0.9752428896448161
+CN_2023,CN_2025,two_binding_complementary_measures_not_same_version,True,,0.7672176411474838
+CA_2023,CA_2025,voluntary_code_to_public_service_strategy_not_same_scope,True,0.0659938537141547,0.8118452916908245

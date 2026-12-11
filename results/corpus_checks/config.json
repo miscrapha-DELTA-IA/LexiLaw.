@@ -1,0 +1,12 @@
+{
+  "protocol": "V5.1",
+  "run_id": "20261207T102109455682Z",
+  "python": "3.13.18",
+  "pandas": "2.2.3",
+  "historical_reference_run": "20261106T175156Z",
+  "expanded_reference_run": "20261106T235356Z",
+  "historical_zip_sha256": "5ba4174bc6a83fb53dcc78b9249dd38e876d8bb8efd1923a89ec226e0140b46c",
+  "expanded_zip_sha256": "d3c18b52a93b1314366aa5d88f1a342235ffc2fbac76c96a1b2894453aef1112",
+  "seed": 42,
+  "models_retrained": false
+}

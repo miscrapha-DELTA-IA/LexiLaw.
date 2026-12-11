@@ -1,0 +1,4 @@
+metric_a,metric_b,n,rho
+tfidf,jaccard,91,0.9139671922280619
+tfidf,sbert,91,0.8055900621118012
+jaccard,sbert,91,0.6799012581621278

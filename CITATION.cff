@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: Please cite the accompanying study and identify the repository commit used.
+type: software
+title: How Can Natural Language Processing Reveal Thematic and Semantic Relationships
+  in AI Governance? A Comparative Analysis across Ten Jurisdictions
+authors:
+- given-names: Raphael
+  family-names: Di Giorgio
+  affiliation: Federal University of Delta do Parnaíba (UFDPAr)
+  orcid: https://orcid.org/0009-0001-6384-8573
+- given-names: Aquiles Esau
+  family-names: da Silva Reis
+  affiliation: Federal University of Delta do Parnaíba (UFDPAr)
+  orcid: https://orcid.org/0009-0003-2375-8439
+- given-names: Rayele
+  family-names: Moreira
+  affiliation: Federal University of Delta do Parnaíba (UFDPAr)
+  orcid: https://orcid.org/0000-0002-4480-732X
+- given-names: Ariel
+  family-names: Soares Teles
+  affiliation: Federal University of Delta do Parnaíba (UFDPAr)
+  orcid: https://orcid.org/0000-0002-0840-3870
+repository-code: https://github.com/miscrapha-DELTA-IA/LexiLaw.

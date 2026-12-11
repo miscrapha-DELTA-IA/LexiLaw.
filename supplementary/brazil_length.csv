@@ -1,0 +1,17 @@
+metric,variable,n,rho_with_gain
+tfidf,derived_characters,12,0.4265734265734266
+tfidf,change_min_derived_characters,12,0.4608863357606768
+tfidf,derived_tokens,12,0.4265734265734266
+tfidf,change_min_derived_tokens,12,0.4608863357606768
+jaccard,derived_characters,12,0.3706293706293707
+jaccard,change_min_derived_characters,12,0.3694708642048401
+jaccard,derived_tokens,12,0.3706293706293707
+jaccard,change_min_derived_tokens,12,0.3694708642048401
+sbert,derived_characters,16,0.4647058823529412
+sbert,change_min_derived_characters,16,0.39904608708630357
+sbert,derived_tokens,16,0.4647058823529412
+sbert,change_min_derived_tokens,16,0.39904608708630357
+centered,derived_characters,16,0.5794117647058823
+centered,change_min_derived_characters,16,0.5181162904910876
+centered,derived_tokens,16,0.5794117647058823
+centered,change_min_derived_tokens,16,0.5181162904910876

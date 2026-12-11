@@ -1,0 +1,7 @@
+mode,metric,max_absolute_delta
+minimal,tfidf,0.0008266590000000074
+minimal,jaccard,0.0002633150000000417
+minimal,dice,0.00033031999999999506
+lemma_concept,tfidf,0.0009718009999999389
+lemma_concept,jaccard,0.0002677159999999734
+lemma_concept,dice,0.00031138800000002353

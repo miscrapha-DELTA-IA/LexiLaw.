@@ -1,0 +1,22 @@
+exhibit,description_or_file,evidence,renderer_or_check
+Table 1,Comparative literature,Literature cited in the manuscript,
+Table 2,Analytical instruments,data/corpus.csv,
+Table 3,Historical LDA selection,supplementary/lda_selection_and_balancing.csv,
+Table 4,Topic readings,supplementary/Topic-Evidence.csv|supplementary/Topic-Terms.csv|supplementary/Topic-Passage-Readings.csv,
+Table 5,Historical networks,supplementary/louvain_network_sensitivity.csv,
+Table 6,Representation agreement and exclusion,results/descriptive/agreement.csv|supplementary/leave_one_out_summary.csv,scripts/reproduce_tables.py
+Table 7,Selected case comparisons,supplementary/Case-Scores.csv,
+Table 8,Matrix sensitivity,supplementary/scenario_comparison.csv,
+Table S1,Topic matching and bootstrap,results/topics_networks/k5_topic_alignment.csv|results/descriptive/bootstrap.csv,
+Figure 1,figures/background_text_as_data.png,Author-supplied illustration,
+Figure 2,figures/06-topic-profiles.pdf,supplementary/Topic-Profiles.csv,scripts/representation_figures.py
+Figure 3,figures/01-agreement.pdf,results/descriptive/agreement.csv|results/descriptive/pair_scores_length.csv|results/descriptive/rank_discrepancies.csv,scripts/representation_figures.py
+Figure 4,figures/02-length.pdf,results/descriptive/length_rank_discrepancies.csv|results/descriptive/length_correlations.csv,scripts/representation_figures.py
+Figure 5,figures/03-centering.pdf,supplementary/pair_rank_changes.csv,scripts/robustness_figures.py
+Figure 6,figures/03-brazil.pdf,results/descriptive/brazil.csv,scripts/representation_figures.py
+Figure 7,figures/04-aligned-projections.pdf,supplementary/aligned_projection_delta.csv|results/topics_networks/k5_topic_alignment.csv,scripts/representation_figures.py
+Figure S1,figures/S1-similarity-matrices.pdf,supplementary/sbert_us_clean.csv|supplementary/tfidf_us_clean.csv|supplementary/jaccard_us_clean.csv|supplementary/dice_lemma_concept_full.csv,scripts/representation_figures.py
+Figure S2,figures/05-network-settings.pdf,results/descriptive/network_temporal_deltas.csv,scripts/representation_figures.py
+Figure S3,figures/S3-length-whitespace.pdf,results/descriptive/length_rank_discrepancies.csv|results/descriptive/length_correlations.csv,scripts/representation_figures.py
+Figure S4,figures/01-document-influence.pdf,supplementary/leave_one_out_summary.csv,scripts/robustness_figures.py
+Figure S5,figures/regulatory-vocabulary.pdf,supplementary/Lexical-Profiles.csv,scripts/vocabulary_figure.py

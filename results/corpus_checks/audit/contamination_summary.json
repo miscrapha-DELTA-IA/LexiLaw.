@@ -1,0 +1,10 @@
+{
+  "doc_id": "US_2025",
+  "occurrences": 13,
+  "fragment_characters": 63,
+  "total_characters": 819,
+  "total_fragment_whitespace_tokens": 91,
+  "affected_lines": 13,
+  "component": "AI_ACTION_PLAN",
+  "original_modified": false
+}

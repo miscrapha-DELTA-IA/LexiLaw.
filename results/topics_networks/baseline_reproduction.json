@@ -1,0 +1,125 @@
+[
+  {
+    "file": "segmentation_preprocessing_diagnostics.csv",
+    "exact_fields_match": true,
+    "numerical_tolerance_met": true,
+    "max_absolute_drift": {}
+  },
+  {
+    "file": "lda_group_partition_audit.csv",
+    "exact_fields_match": true,
+    "numerical_tolerance_met": true,
+    "max_absolute_drift": {}
+  },
+  {
+    "file": "lda_selection_and_balancing.csv",
+    "exact_fields_match": true,
+    "numerical_tolerance_met": true,
+    "max_absolute_drift": {
+      "validation_vocabulary_coverage": 0.0,
+      "test_vocabulary_coverage": 0.0,
+      "validation_perplexity": 0.0,
+      "cv_coherence": 0.0,
+      "heldout_test_perplexity": 0.0
+    }
+  },
+  {
+    "file": "lda_final_topics.csv",
+    "exact_fields_match": true,
+    "numerical_tolerance_met": true,
+    "max_absolute_drift": {
+      "probability": 0.0
+    }
+  },
+  {
+    "file": "lda_document_topic_profiles.csv",
+    "exact_fields_match": true,
+    "numerical_tolerance_met": true,
+    "max_absolute_drift": {
+      "mean_segment_probability": 0.0,
+      "length_weighted_probability": 0.0
+    }
+  },
+  {
+    "file": "lda_topic_bootstrap_summary.csv",
+    "exact_fields_match": true,
+    "numerical_tolerance_met": true,
+    "max_absolute_drift": {
+      "mean": 0.0,
+      "std": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    }
+  },
+  {
+    "file": "louvain_network_sensitivity.csv",
+    "exact_fields_match": true,
+    "numerical_tolerance_met": true,
+    "max_absolute_drift": {
+      "threshold_ratio": 0.0,
+      "modularity": 0.0,
+      "density": 0.0
+    }
+  },
+  {
+    "file": "frozen_k5_new_countries_projection.csv",
+    "exact_fields_match": true,
+    "numerical_tolerance_met": true,
+    "max_absolute_drift": {
+      "baseline_vocabulary_coverage": 0.0,
+      "T1": 0.0,
+      "T2": 0.0,
+      "T3": 0.0,
+      "T4": 0.0,
+      "T5": 0.0
+    }
+  },
+  {
+    "file": "tfidf_minimal_full.csv",
+    "exact_fields_match": true,
+    "numerical_tolerance_met": true,
+    "max_absolute_drift": {
+      "matrix": 0.0
+    }
+  },
+  {
+    "file": "jaccard_minimal_full.csv",
+    "exact_fields_match": true,
+    "numerical_tolerance_met": true,
+    "max_absolute_drift": {
+      "matrix": 0.0
+    }
+  },
+  {
+    "file": "dice_minimal_full.csv",
+    "exact_fields_match": true,
+    "numerical_tolerance_met": true,
+    "max_absolute_drift": {
+      "matrix": 0.0
+    }
+  },
+  {
+    "file": "tfidf_lemma_concept_full.csv",
+    "exact_fields_match": true,
+    "numerical_tolerance_met": true,
+    "max_absolute_drift": {
+      "matrix": 0.0
+    }
+  },
+  {
+    "file": "jaccard_lemma_concept_full.csv",
+    "exact_fields_match": true,
+    "numerical_tolerance_met": true,
+    "max_absolute_drift": {
+      "matrix": 0.0
+    }
+  },
+  {
+    "file": "dice_lemma_concept_full.csv",
+    "exact_fields_match": true,
+    "numerical_tolerance_met": true,
+    "max_absolute_drift": {
+      "matrix": 0.0
+    }
+  }
+]

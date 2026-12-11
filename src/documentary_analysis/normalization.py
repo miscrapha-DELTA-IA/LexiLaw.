@@ -1,0 +1,23 @@
+CONCEPT_MAP=[
+ (r'\bartificial[-\s]+intelligence[-\s]+high[-\s]+risk[-\s]+system(s)?\b','high_risk_system'),
+ (r'\bhigh[-\s]+risk[-\s]+ai[-\s]+system(s)?\b','high_risk_system'),
+ (r'\bhigh[-\s]+risk[-\s]+artificial[-\s]+intelligence[-\s]+system(s)?\b','high_risk_system'),
+ (r'\bartificial[-\s]+intelligence[-\s]+system(s)?\b','artificial_intelligence_system'),
+ (r'\bai[-\s]+system(s)?\b','artificial_intelligence_system'),
+ (r'\bhigh[-\s]+risk[-\s]+system(s)?\b','high_risk_system'),
+ (r'\bhigh[-\s]+risk\b','high_risk'),
+ (r'\bartificial[-\s]+intelligence\b','artificial_intelligence'),
+ (r'\balgorithmic[-\s]+impact[-\s]+assessment(s)?\b','algorithmic_impact_assessment'),
+ (r'\bregulatory[-\s]+sandbox(es)?\b','regulatory_sandbox'),
+ (r'\bgeneral[-\s]+purpose[-\s]+ai\b','general_purpose_ai'),
+ (r'\bai[-\s]+actor(s)?\b','ai_actor'),
+ (r'\bai[-\s]+provider(s)?\b','ai_provider'),
+ (r'\bai[-\s]+deployer(s)?\b','ai_deployer'),
+ (r'\bsynthetic[-\s]+content\b','synthetic_content'),
+ (r'\bgenerative[-\s]+ai\b','generative_ai'),
+ (r'\bhuman[-\s]+oversight\b','human_oversight'),
+ (r'\bai\b','artificial_intelligence'),
+]
+# Preservar vocabulário normativo e negações; stoplist não é universal.
+PROTECTED={'shall','may','must','should','can','cannot','not','no','nor','never','without','unless','prohibit','prohibited','require','required','mandatory'}
+CUSTOM_STRUCTURAL={'article','chapter','section','subsection','paragraph','page','pages'}

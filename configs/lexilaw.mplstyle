@@ -1,0 +1,26 @@
+font.family: Liberation Sans
+font.size: 9
+axes.labelsize: 9
+axes.titlesize: 9
+axes.titleweight: normal
+xtick.labelsize: 8
+ytick.labelsize: 8
+legend.fontsize: 8
+axes.linewidth: 0.75
+axes.spines.top: False
+axes.spines.right: False
+axes.spines.left: True
+axes.spines.bottom: True
+xtick.major.width: 0.7
+ytick.major.width: 0.7
+xtick.major.size: 3
+ytick.major.size: 3
+axes.grid: False
+grid.linewidth: 0.45
+grid.alpha: 0.8
+figure.facecolor: white
+axes.facecolor: white
+savefig.facecolor: white
+savefig.dpi: 600
+pdf.fonttype: 42
+svg.fonttype: none

@@ -1,0 +1,217 @@
+﻿instrument,dimension,vocabulary,language,tokens,mentions,per_1000,lines_with_match
+AU_2024,Risk and Safety,core,en,29427.0,157.0,5.335236347571958,148.0
+AU_2024,Risk and Safety,full,en,29427.0,513.0,17.432969721684167,429.0
+AU_2024,Rights and Data Protection,core,en,29427.0,57.0,1.9369966357426853,50.0
+AU_2024,Rights and Data Protection,full,en,29427.0,77.0,2.6166445781085397,66.0
+AU_2024,Accountability and Oversight,core,en,29427.0,42.0,1.4272606789682944,39.0
+AU_2024,Accountability and Oversight,full,en,29427.0,104.0,3.5341693003024433,95.0
+AU_2024,Transparency and Disclosure,core,en,29427.0,37.0,1.2573486933768308,37.0
+AU_2024,Transparency and Disclosure,full,en,29427.0,49.0,1.6651374587963435,47.0
+AU_2024,Innovation and Development,core,en,29427.0,32.0,1.0874367077853673,31.0
+AU_2024,Innovation and Development,full,en,29427.0,58.0,1.970979032860978,52.0
+AU_2024,Human Agency,core,en,29427.0,15.0,0.5097359567743909,15.0
+AU_2024,Human Agency,full,en,29427.0,21.0,0.7136303394841472,20.0
+AU_2025,Risk and Safety,core,en,11871.0,2.0,0.16847780304944823,2.0
+AU_2025,Risk and Safety,full,en,11871.0,110.0,9.266279167719652,98.0
+AU_2025,Rights and Data Protection,core,en,11871.0,11.0,0.9266279167719653,11.0
+AU_2025,Rights and Data Protection,full,en,11871.0,16.0,1.3478224243955859,16.0
+AU_2025,Accountability and Oversight,core,en,11871.0,2.0,0.16847780304944823,2.0
+AU_2025,Accountability and Oversight,full,en,11871.0,16.0,1.3478224243955859,15.0
+AU_2025,Transparency and Disclosure,core,en,11871.0,13.0,1.0951057198214136,13.0
+AU_2025,Transparency and Disclosure,full,en,11871.0,20.0,1.6847780304944824,18.0
+AU_2025,Innovation and Development,core,en,11871.0,26.0,2.190211439642827,26.0
+AU_2025,Innovation and Development,full,en,11871.0,109.0,9.182040266194928,104.0
+AU_2025,Human Agency,core,en,11871.0,1.0,0.08423890152472412,1.0
+AU_2025,Human Agency,full,en,11871.0,1.0,0.08423890152472412,1.0
+BR_2023,Risk and Safety,core,en,8902.0,31.0,3.48236351381712,31.0
+BR_2023,Risk and Safety,full,en,8902.0,96.0,10.784093462143339,89.0
+BR_2023,Rights and Data Protection,core,en,8902.0,20.0,2.246686137946529,18.0
+BR_2023,Rights and Data Protection,full,en,8902.0,44.0,4.942709503482363,40.0
+BR_2023,Accountability and Oversight,core,en,8902.0,4.0,0.4493372275893058,4.0
+BR_2023,Accountability and Oversight,full,en,8902.0,21.0,2.359020444843855,21.0
+BR_2023,Transparency and Disclosure,core,en,8902.0,13.0,1.4603459896652438,11.0
+BR_2023,Transparency and Disclosure,full,en,8902.0,19.0,2.1343518310492025,17.0
+BR_2023,Innovation and Development,core,en,8902.0,15.0,1.6850146034598967,15.0
+BR_2023,Innovation and Development,full,en,8902.0,18.0,2.022017524151876,18.0
+BR_2023,Human Agency,core,en,8902.0,10.0,1.1233430689732644,10.0
+BR_2023,Human Agency,full,en,8902.0,11.0,1.2356773758705908,11.0
+BR_2025,Risk and Safety,core,en,13267.0,46.0,3.467249566593804,45.0
+BR_2025,Risk and Safety,full,en,13267.0,118.0,8.89424888821889,111.0
+BR_2025,Rights and Data Protection,core,en,13267.0,31.0,2.3366247079219113,28.0
+BR_2025,Rights and Data Protection,full,en,13267.0,46.0,3.467249566593804,40.0
+BR_2025,Accountability and Oversight,core,en,13267.0,10.0,0.7537499057812618,10.0
+BR_2025,Accountability and Oversight,full,en,13267.0,42.0,3.1657496042812996,40.0
+BR_2025,Transparency and Disclosure,core,en,13267.0,11.0,0.8291248963593879,9.0
+BR_2025,Transparency and Disclosure,full,en,13267.0,25.0,1.8843747644531545,23.0
+BR_2025,Innovation and Development,core,en,13267.0,24.0,1.8089997738750283,23.0
+BR_2025,Innovation and Development,full,en,13267.0,51.0,3.844124519484435,44.0
+BR_2025,Human Agency,core,en,13267.0,7.0,0.5276249340468833,7.0
+BR_2025,Human Agency,full,en,13267.0,7.0,0.5276249340468833,7.0
+CA_2023,Risk and Safety,core,en,1400.0,4.0,2.857142857142857,4.0
+CA_2023,Risk and Safety,full,en,1400.0,29.0,20.714285714285715,22.0
+CA_2023,Rights and Data Protection,core,en,1400.0,5.0,3.5714285714285716,3.0
+CA_2023,Rights and Data Protection,full,en,1400.0,8.0,5.714285714285714,6.0
+CA_2023,Accountability and Oversight,core,en,1400.0,2.0,1.4285714285714286,2.0
+CA_2023,Accountability and Oversight,full,en,1400.0,8.0,5.714285714285714,6.0
+CA_2023,Transparency and Disclosure,core,en,1400.0,3.0,2.142857142857143,3.0
+CA_2023,Transparency and Disclosure,full,en,1400.0,3.0,2.142857142857143,3.0
+CA_2023,Innovation and Development,core,en,1400.0,2.0,1.4285714285714286,2.0
+CA_2023,Innovation and Development,full,en,1400.0,2.0,1.4285714285714286,2.0
+CA_2023,Human Agency,core,en,1400.0,2.0,1.4285714285714286,2.0
+CA_2023,Human Agency,full,en,1400.0,2.0,1.4285714285714286,2.0
+CA_2025,Risk and Safety,core,en,8071.0,3.0,0.37170115227357203,3.0
+CA_2025,Risk and Safety,full,en,8071.0,43.0,5.3277165159212,40.0
+CA_2025,Rights and Data Protection,core,en,8071.0,19.0,2.354107297732623,17.0
+CA_2025,Rights and Data Protection,full,en,8071.0,21.0,2.6019080659150045,19.0
+CA_2025,Accountability and Oversight,core,en,8071.0,4.0,0.49560153636476273,4.0
+CA_2025,Accountability and Oversight,full,en,8071.0,10.0,1.2390038409119069,9.0
+CA_2025,Transparency and Disclosure,core,en,8071.0,14.0,1.7346053772766696,14.0
+CA_2025,Transparency and Disclosure,full,en,8071.0,18.0,2.230206913641432,17.0
+CA_2025,Innovation and Development,core,en,8071.0,6.0,0.7434023045471441,6.0
+CA_2025,Innovation and Development,full,en,8071.0,22.0,2.725808450006195,22.0
+CA_2025,Human Agency,core,en,8071.0,1.0,0.12390038409119068,1.0
+CA_2025,Human Agency,full,en,8071.0,1.0,0.12390038409119068,1.0
+CL_2024,Risk and Safety,core,es,,,,
+CL_2024,Risk and Safety,full,es,,,,
+CL_2024,Rights and Data Protection,core,es,,,,
+CL_2024,Rights and Data Protection,full,es,,,,
+CL_2024,Accountability and Oversight,core,es,,,,
+CL_2024,Accountability and Oversight,full,es,,,,
+CL_2024,Transparency and Disclosure,core,es,,,,
+CL_2024,Transparency and Disclosure,full,es,,,,
+CL_2024,Innovation and Development,core,es,,,,
+CL_2024,Innovation and Development,full,es,,,,
+CL_2024,Human Agency,core,es,,,,
+CL_2024,Human Agency,full,es,,,,
+CL_2025,Risk and Safety,core,es,,,,
+CL_2025,Risk and Safety,full,es,,,,
+CL_2025,Rights and Data Protection,core,es,,,,
+CL_2025,Rights and Data Protection,full,es,,,,
+CL_2025,Accountability and Oversight,core,es,,,,
+CL_2025,Accountability and Oversight,full,es,,,,
+CL_2025,Transparency and Disclosure,core,es,,,,
+CL_2025,Transparency and Disclosure,full,es,,,,
+CL_2025,Innovation and Development,core,es,,,,
+CL_2025,Innovation and Development,full,es,,,,
+CL_2025,Human Agency,core,es,,,,
+CL_2025,Human Agency,full,es,,,,
+CN_2023,Risk and Safety,core,zh,,,,
+CN_2023,Risk and Safety,full,zh,,,,
+CN_2023,Rights and Data Protection,core,zh,,,,
+CN_2023,Rights and Data Protection,full,zh,,,,
+CN_2023,Accountability and Oversight,core,zh,,,,
+CN_2023,Accountability and Oversight,full,zh,,,,
+CN_2023,Transparency and Disclosure,core,zh,,,,
+CN_2023,Transparency and Disclosure,full,zh,,,,
+CN_2023,Innovation and Development,core,zh,,,,
+CN_2023,Innovation and Development,full,zh,,,,
+CN_2023,Human Agency,core,zh,,,,
+CN_2023,Human Agency,full,zh,,,,
+CN_2025,Risk and Safety,core,zh,,,,
+CN_2025,Risk and Safety,full,zh,,,,
+CN_2025,Rights and Data Protection,core,zh,,,,
+CN_2025,Rights and Data Protection,full,zh,,,,
+CN_2025,Accountability and Oversight,core,zh,,,,
+CN_2025,Accountability and Oversight,full,zh,,,,
+CN_2025,Transparency and Disclosure,core,zh,,,,
+CN_2025,Transparency and Disclosure,full,zh,,,,
+CN_2025,Innovation and Development,core,zh,,,,
+CN_2025,Innovation and Development,full,zh,,,,
+CN_2025,Human Agency,core,zh,,,,
+CN_2025,Human Agency,full,zh,,,,
+EU_2021,Risk and Safety,core,en,45690.0,310.0,6.7848544539286495,305.0
+EU_2021,Risk and Safety,full,en,45690.0,575.0,12.584810680674108,511.0
+EU_2021,Rights and Data Protection,core,en,45690.0,134.0,2.9328080542788357,132.0
+EU_2021,Rights and Data Protection,full,en,45690.0,156.0,3.414313854235062,151.0
+EU_2021,Accountability and Oversight,core,en,45690.0,153.0,3.3486539724228495,149.0
+EU_2021,Accountability and Oversight,full,en,45690.0,288.0,6.303348653972423,277.0
+EU_2021,Transparency and Disclosure,core,en,45690.0,29.0,0.6347121908513897,29.0
+EU_2021,Transparency and Disclosure,full,en,45690.0,68.0,1.4882906544101553,68.0
+EU_2021,Innovation and Development,core,en,45690.0,34.0,0.7441453272050776,32.0
+EU_2021,Innovation and Development,full,en,45690.0,66.0,1.4445173998686802,61.0
+EU_2021,Human Agency,core,en,45690.0,15.0,0.3282994090610637,15.0
+EU_2021,Human Agency,full,en,45690.0,17.0,0.3720726636025388,17.0
+EU_2024,Risk and Safety,core,en,88568.0,520.0,5.871195014000542,497.0
+EU_2024,Risk and Safety,full,en,88568.0,996.0,11.2455966037395,860.0
+EU_2024,Rights and Data Protection,core,en,88568.0,231.0,2.608165477373318,209.0
+EU_2024,Rights and Data Protection,full,en,88568.0,275.0,3.104958901634902,242.0
+EU_2024,Accountability and Oversight,core,en,88568.0,268.0,3.025923584138741,260.0
+EU_2024,Accountability and Oversight,full,en,88568.0,496.0,5.600216782585132,464.0
+EU_2024,Transparency and Disclosure,core,en,88568.0,53.0,0.598410261042363,53.0
+EU_2024,Transparency and Disclosure,full,en,88568.0,125.0,1.4113449552885917,123.0
+EU_2024,Innovation and Development,core,en,88568.0,99.0,1.1177852045885648,96.0
+EU_2024,Innovation and Development,full,en,88568.0,126.0,1.4226357149309006,117.0
+EU_2024,Human Agency,core,en,88568.0,23.0,0.2596874717731009,23.0
+EU_2024,Human Agency,full,en,88568.0,26.0,0.2935597507000271,26.0
+GB_2023,Risk and Safety,core,en,30520.0,27.0,0.8846657929226737,26.0
+GB_2023,Risk and Safety,full,en,30520.0,343.0,11.238532110091743,264.0
+GB_2023,Rights and Data Protection,core,en,30520.0,42.0,1.3761467889908257,39.0
+GB_2023,Rights and Data Protection,full,en,30520.0,85.0,2.7850589777195283,76.0
+GB_2023,Accountability and Oversight,core,en,30520.0,34.0,1.1140235910878113,32.0
+GB_2023,Accountability and Oversight,full,en,30520.0,98.0,3.2110091743119265,90.0
+GB_2023,Transparency and Disclosure,core,en,30520.0,69.0,2.260812581913499,57.0
+GB_2023,Transparency and Disclosure,full,en,30520.0,79.0,2.5884665792922674,65.0
+GB_2023,Innovation and Development,core,en,30520.0,173.0,5.6684141546526865,164.0
+GB_2023,Innovation and Development,full,en,30520.0,217.0,7.110091743119266,197.0
+GB_2023,Human Agency,core,en,30520.0,2.0,0.0655307994757536,2.0
+GB_2023,Human Agency,full,en,30520.0,15.0,0.49148099606815204,15.0
+GB_2024,Risk and Safety,core,en,42331.0,46.0,1.0866740686494532,44.0
+GB_2024,Risk and Safety,full,en,42331.0,570.0,13.465309111525832,434.0
+GB_2024,Rights and Data Protection,core,en,42331.0,73.0,1.7245045002480452,56.0
+GB_2024,Rights and Data Protection,full,en,42331.0,104.0,2.4568283291205026,82.0
+GB_2024,Accountability and Oversight,core,en,42331.0,40.0,0.9449339727386549,35.0
+GB_2024,Accountability and Oversight,full,en,42331.0,126.0,2.976542014126763,106.0
+GB_2024,Transparency and Disclosure,core,en,42331.0,80.0,1.8898679454773097,64.0
+GB_2024,Transparency and Disclosure,full,en,42331.0,99.0,2.338711582528171,77.0
+GB_2024,Innovation and Development,core,en,42331.0,179.0,4.228579528005481,174.0
+GB_2024,Innovation and Development,full,en,42331.0,264.0,6.236564220075122,245.0
+GB_2024,Human Agency,core,en,42331.0,2.0,0.047246698636932746,2.0
+GB_2024,Human Agency,full,en,42331.0,9.0,0.21261014386619734,9.0
+JP_2025,Risk and Safety,core,en,3007.0,0.0,0.0,0.0
+JP_2025,Risk and Safety,full,en,3007.0,1.0,0.3325573661456601,1.0
+JP_2025,Rights and Data Protection,core,en,3007.0,0.0,0.0,0.0
+JP_2025,Rights and Data Protection,full,en,3007.0,0.0,0.0,0.0
+JP_2025,Accountability and Oversight,core,en,3007.0,0.0,0.0,0.0
+JP_2025,Accountability and Oversight,full,en,3007.0,0.0,0.0,0.0
+JP_2025,Transparency and Disclosure,core,en,3007.0,1.0,0.3325573661456601,1.0
+JP_2025,Transparency and Disclosure,full,en,3007.0,1.0,0.3325573661456601,1.0
+JP_2025,Innovation and Development,core,en,3007.0,46.0,15.297638842700366,46.0
+JP_2025,Innovation and Development,full,en,3007.0,63.0,20.951114067176587,59.0
+JP_2025,Human Agency,core,en,3007.0,0.0,0.0,0.0
+JP_2025,Human Agency,full,en,3007.0,0.0,0.0,0.0
+KR_2025,Risk and Safety,core,en,8133.0,2.0,0.24591171769334808,2.0
+KR_2025,Risk and Safety,full,en,8133.0,48.0,5.901881224640354,41.0
+KR_2025,Rights and Data Protection,core,en,8133.0,9.0,1.1066027296200664,9.0
+KR_2025,Rights and Data Protection,full,en,8133.0,10.0,1.2295585884667404,10.0
+KR_2025,Accountability and Oversight,core,en,8133.0,1.0,0.12295585884667404,1.0
+KR_2025,Accountability and Oversight,full,en,8133.0,4.0,0.49182343538669615,4.0
+KR_2025,Transparency and Disclosure,core,en,8133.0,2.0,0.24591171769334808,2.0
+KR_2025,Transparency and Disclosure,full,en,8133.0,10.0,1.2295585884667404,9.0
+KR_2025,Innovation and Development,core,en,8133.0,16.0,1.9672937415467846,14.0
+KR_2025,Innovation and Development,full,en,8133.0,38.0,4.672322636173614,33.0
+KR_2025,Human Agency,core,en,8133.0,0.0,0.0,0.0
+KR_2025,Human Agency,full,en,8133.0,0.0,0.0,0.0
+US_2023,Risk and Safety,core,en,19829.0,18.0,0.907761359624792,17.0
+US_2023,Risk and Safety,full,en,19829.0,249.0,12.557365474809622,141.0
+US_2023,Rights and Data Protection,core,en,19829.0,42.0,2.118109839124515,25.0
+US_2023,Rights and Data Protection,full,en,19829.0,84.0,4.23621967824903,45.0
+US_2023,Accountability and Oversight,core,en,19829.0,3.0,0.15129355993746532,3.0
+US_2023,Accountability and Oversight,full,en,19829.0,34.0,1.7146603459579404,27.0
+US_2023,Transparency and Disclosure,core,en,19829.0,6.0,0.30258711987493064,6.0
+US_2023,Transparency and Disclosure,full,en,19829.0,12.0,0.6051742397498613,11.0
+US_2023,Innovation and Development,core,en,19829.0,24.0,1.2103484794997226,22.0
+US_2023,Innovation and Development,full,en,19829.0,62.0,3.12673357204095,44.0
+US_2023,Human Agency,core,en,19829.0,2.0,0.10086237329164355,2.0
+US_2023,Human Agency,full,en,19829.0,3.0,0.15129355993746532,3.0
+US_2025,Risk and Safety,core,en,10987.0,3.0,0.2730499681441704,3.0
+US_2025,Risk and Safety,full,en,10987.0,71.0,6.4621825794120324,28.0
+US_2025,Rights and Data Protection,core,en,10987.0,5.0,0.455083280240284,4.0
+US_2025,Rights and Data Protection,full,en,10987.0,6.0,0.5460999362883407,5.0
+US_2025,Accountability and Oversight,core,en,10987.0,0.0,0.0,0.0
+US_2025,Accountability and Oversight,full,en,10987.0,11.0,1.0011832165286247,4.0
+US_2025,Transparency and Disclosure,core,en,10987.0,4.0,0.3640666241922272,4.0
+US_2025,Transparency and Disclosure,full,en,10987.0,7.0,0.6371165923363976,7.0
+US_2025,Innovation and Development,core,en,10987.0,26.0,2.3664330572494765,15.0
+US_2025,Innovation and Development,full,en,10987.0,65.0,5.9160826431236915,25.0
+US_2025,Human Agency,core,en,10987.0,0.0,0.0,0.0
+US_2025,Human Agency,full,en,10987.0,0.0,0.0,0.0

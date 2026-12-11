@@ -1,0 +1,11 @@
+{
+  "original_eligible": 8874,
+  "corrected_eligible": 8874,
+  "common_eligible": 8874,
+  "original_only": 0,
+  "corrected_only": 0,
+  "common_partition_changes_after_resplit": 0,
+  "excluded_for_group_conflicts": 0,
+  "fixed_common_cohort": 8874,
+  "fixed_comparison": "identical full membership; full scenario comparison already paired"
+}

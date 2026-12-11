@@ -1,0 +1,12 @@
+{
+  "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+  "device": "cpu",
+  "torch": "2.14.1+cpu",
+  "max_seq": 128,
+  "chunk_margin": 16,
+  "batch_size": 48,
+  "normalize_embeddings": false,
+  "aggregation": "source_token_weighted_mean",
+  "original_chunk_manifest_match": true
+}

@@ -1,0 +1,8 @@
+dimension,Jobin_2019_anchor,Correa_2023_anchor,OECD_LEGAL_0449_anchor,operational_choice_and_boundary
+Risk and Safety,Non-maleficence,Non-maleficence and security,Robustness security and safety,Risk assessment and mitigation are core; generic security includes national security and requires context
+Rights and Data Protection,"Justice and fairness; privacy","Fairness and privacy",Human rights democratic values fairness and privacy,Specific rights and personal-information terms are core; generic data is excluded
+Accountability and Oversight,Responsibility,Accountability,Accountability,Institutional supervision and conformity vocabulary extend the broad principle to legislative mechanisms
+Transparency and Disclosure,Transparency,Transparency,Transparency and explainability,Public disclosure and machine-readable marking may serve different audiences
+Innovation and Development,Beneficence is broader and only indirectly relevant,Beneficence is broader and only indirectly relevant,Investing in AI research and development; building human capacity,The policy dimension comes chiefly from OECD recommendations to governments
+Human Agency,Freedom and autonomy,Freedom and autonomy,Human agency and oversight within human-centred values,Human intervention and review are narrow observables; automated decisions can be discussed without these exact phrases
+

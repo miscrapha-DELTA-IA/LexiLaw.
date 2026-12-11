@@ -1,0 +1,38 @@
+doc_id,community,terms,active_terms
+BR_2023,0,"competent, authority, shall, art, artificial_intelligence",5
+BR_2023,1,"use, development, artificial_intelligence_system",3
+BR_2023,2,"intelligence, system",2
+BR_2023,3,"governance, measure",2
+BR_2023,4,"protection, right",2
+BR_2023,5,"law, no",2
+BR_2025,0,"authority, competent, sectoral, shall, may",5
+BR_2025,1,"artificial_intelligence_system, development, use, technological",4
+BR_2025,2,"law, no",2
+BR_2025,3,"forth, set",2
+BR_2025,4,"group, individual",2
+EU_2021,0,"requirement, set",2
+EU_2021,1,"member, state",2
+EU_2021,2,"authority, shall, national, commission",4
+EU_2021,3,"body, notify",2
+EU_2021,4,"assessment, conformity",2
+EU_2021,5,"market, service, place",3
+EU_2021,6,"european, parliament, eu, regulation, council",5
+EU_2024,0,"authority, market, surveillance, shall, competent, commission, national, service",8
+EU_2024,1,"law, union",2
+EU_2024,2,"model, general_purpose_ai, provider",3
+EU_2024,3,"member, state",2
+EU_2024,4,"body, notify",2
+EU_2024,5,"assessment, conformity",2
+EU_2024,6,"eu, european, parliament, council, regulation, no, should",7
+US_2023,0,"artificial_intelligence, use, technology, critical, relate, include, risk, development, model",9
+US_2023,1,"secretary, shall, security, homeland, director, national, consultation, appropriate, agency",9
+US_2023,2,"federal, government",2
+US_2023,3,"order, day, date",3
+US_2023,4,"states, united",2
+US_2025,0,"federal, agency",2
+US_2025,1,"security, national",2
+US_2025,2,"policy, action, recommend, lead, doc",5
+US_2025,3,"artificial_intelligence, development, infrastructure, adoption, american, innovation, use, america, technology",9
+US_2025,4,"center, datum",2
+US_2025,5,"states, united",2
+US_2025,6,"state, law",2

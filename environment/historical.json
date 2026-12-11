@@ -1,0 +1,101 @@
+{
+  "protocol": "LexiLaw_V4_1_v1.0",
+  "run_id_utc": "20261106T175156Z",
+  "scenario": "historical",
+  "base_document_ids": [
+    "BR_2023",
+    "BR_2025",
+    "EU_2021",
+    "EU_2024",
+    "US_2023",
+    "US_2025"
+  ],
+  "analysis_english_document_ids": [
+    "BR_2023",
+    "BR_2025",
+    "EU_2021",
+    "EU_2024",
+    "US_2023",
+    "US_2025"
+  ],
+  "crosslingual_document_ids": [
+    "BR_2023",
+    "BR_2025",
+    "EU_2021",
+    "EU_2024",
+    "US_2023",
+    "US_2025"
+  ],
+  "expanded_approved_document_ids": [],
+  "historic_counts_verified": true,
+  "historic_tokens": 191374,
+  "historic_microsegments": 12589,
+  "lda_segment_count_eligible": 8874,
+  "lda_selected_k_by_condition": {
+    "lemma_cap": 3,
+    "lemma_equal_min": 3,
+    "lemma_full": 3,
+    "minimal_full": 3
+  },
+  "crosslingual_sbert_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "sbert_requested_revision": null,
+  "sbert_actual_max_seq": 128,
+  "sbert_resolved_commit_hash": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+  "sbert_model_revision_confirmed_by_hub": true,
+  "spacy_model": {
+    "name": "core_web_sm",
+    "version": "3.8.0"
+  },
+  "sbert_chunks_verified": 2368,
+  "sbert_chunks_over_limit": 0,
+  "lda_k_values": [
+    3,
+    5,
+    7
+  ],
+  "lda_reference_k": 5,
+  "lda_max_iter": 20,
+  "lda_split_method": "StratifiedGroupKFold(5), 3:1:1; disjoint union-find groups across raw-normalized or lemma-exact text",
+  "lda_partition_counts": {
+    "train": 5316,
+    "validation": 1787,
+    "test": 1771
+  },
+  "lda_duplicate_groups": 8650,
+  "lda_group_leakage_raw_or_lemma": 0,
+  "lda_hyperparameter_selection": "minimum validation perplexity; test reserved for selected K and a priori K5",
+  "lda_test_unit": "within-document segment group, not independent new legal instrument",
+  "lda_coherence_enabled": true,
+  "lda_bootstrap_repeats": 5,
+  "lda_balance_sensitivity": true,
+  "lda_cap_per_document": 400,
+  "network_main_window": 3,
+  "network_threshold_ratio": 0.002,
+  "seed": 42,
+  "python": "3.13.18",
+  "versions": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3",
+    "scikit-learn": "1.6.1",
+    "spacy": "3.8.18",
+    "gensim": "4.4.0",
+    "sentence-transformers": "5.7.0",
+    "matplotlib": "3.10.0",
+    "seaborn": "0.13.2",
+    "networkx": "3.7",
+    "joblib": "1.6.0",
+    "torch": "2.11.0+cpu",
+    "transformers": "5.22.0"
+  },
+  "scientific_limitations": [
+    "No direct proof of legal convergence or causality",
+    "Historical BR English translation provenance requires checking",
+    "US_2025 historical input is an aggregate, not necessarily an atomic legal instrument",
+    "Within-document holdout is not a test of new-jurisdiction generalization",
+    "Stratified groups and tests do not make correlated legal segments independent",
+    "Human topic interpretation remains pending",
+    "Original vs extended corpus compared only after source verification and genre stratification",
+    "Lexical results exclude non-English texts without an approved English equivalent"
+  ]
+}

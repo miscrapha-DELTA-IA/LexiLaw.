@@ -1,0 +1,16 @@
+{
+  "group_count": 8650,
+  "groups_size_gt_1": 158,
+  "raw_normalized_sha_overlap_between_partitions": 0,
+  "lemma_sha_overlap_between_partitions": 0,
+  "group_overlap_between_partitions": 0,
+  "train_n": 5316,
+  "validation_n": 1787,
+  "test_n": 1771,
+  "selection_policy": "Validation perplexity only; a priori K=5 also scored once on test",
+  "selected_folds": {
+    "validation": 2,
+    "test": 3
+  },
+  "scope": "Within the same regulatory documents; not document-external generalization"
+}

@@ -1,0 +1,67 @@
+dimension,definition,tier,exact_expression,exclusions_ambiguity_overlap
+Risk and Safety,"Identifying, evaluating or reducing threats to systems or persons",core,risk assessment,Generic risk includes financial and operational risk; security includes national security.
+Risk and Safety,"Identifying, evaluating or reducing threats to systems or persons",core,risk management,Generic risk includes financial and operational risk; security includes national security.
+Risk and Safety,"Identifying, evaluating or reducing threats to systems or persons",core,high risk,Generic risk includes financial and operational risk; security includes national security.
+Risk and Safety,"Identifying, evaluating or reducing threats to systems or persons",core,safety testing,Generic risk includes financial and operational risk; security includes national security.
+Risk and Safety,"Identifying, evaluating or reducing threats to systems or persons",core,risk mitigation,Generic risk includes financial and operational risk; security includes national security.
+Risk and Safety,"Identifying, evaluating or reducing threats to systems or persons",extended,safety,Generic risk includes financial and operational risk; security includes national security.
+Risk and Safety,"Identifying, evaluating or reducing threats to systems or persons",extended,security,Generic risk includes financial and operational risk; security includes national security.
+Risk and Safety,"Identifying, evaluating or reducing threats to systems or persons",extended,robustness,Generic risk includes financial and operational risk; security includes national security.
+Risk and Safety,"Identifying, evaluating or reducing threats to systems or persons",extended,harm,Generic risk includes financial and operational risk; security includes national security.
+Risk and Safety,"Identifying, evaluating or reducing threats to systems or persons",extended,harms,Generic risk includes financial and operational risk; security includes national security.
+Risk and Safety,"Identifying, evaluating or reducing threats to systems or persons",extended,risk,Generic risk includes financial and operational risk; security includes national security.
+Risk and Safety,"Identifying, evaluating or reducing threats to systems or persons",extended,risks,Generic risk includes financial and operational risk; security includes national security.
+Rights and Data Protection,"Rights, equal treatment, privacy and handling of personal information",core,fundamental rights,Generic data and right are excluded; fairness may refer to procedure.
+Rights and Data Protection,"Rights, equal treatment, privacy and handling of personal information",core,human rights,Generic data and right are excluded; fairness may refer to procedure.
+Rights and Data Protection,"Rights, equal treatment, privacy and handling of personal information",core,personal data,Generic data and right are excluded; fairness may refer to procedure.
+Rights and Data Protection,"Rights, equal treatment, privacy and handling of personal information",core,personal information,Generic data and right are excluded; fairness may refer to procedure.
+Rights and Data Protection,"Rights, equal treatment, privacy and handling of personal information",core,data protection,Generic data and right are excluded; fairness may refer to procedure.
+Rights and Data Protection,"Rights, equal treatment, privacy and handling of personal information",core,privacy,Generic data and right are excluded; fairness may refer to procedure.
+Rights and Data Protection,"Rights, equal treatment, privacy and handling of personal information",extended,discrimination,Generic data and right are excluded; fairness may refer to procedure.
+Rights and Data Protection,"Rights, equal treatment, privacy and handling of personal information",extended,discriminatory,Generic data and right are excluded; fairness may refer to procedure.
+Rights and Data Protection,"Rights, equal treatment, privacy and handling of personal information",extended,fairness,Generic data and right are excluded; fairness may refer to procedure.
+Rights and Data Protection,"Rights, equal treatment, privacy and handling of personal information",extended,civil rights,Generic data and right are excluded; fairness may refer to procedure.
+Rights and Data Protection,"Rights, equal treatment, privacy and handling of personal information",extended,non discrimination,Generic data and right are excluded; fairness may refer to procedure.
+Accountability and Oversight,"Assignment of answerability, audit or institutional supervision",core,accountability,Monitoring may describe technical operations. Human oversight also concerns human agency.
+Accountability and Oversight,"Assignment of answerability, audit or institutional supervision",core,conformity assessment,Monitoring may describe technical operations. Human oversight also concerns human agency.
+Accountability and Oversight,"Assignment of answerability, audit or institutional supervision",core,market surveillance,Monitoring may describe technical operations. Human oversight also concerns human agency.
+Accountability and Oversight,"Assignment of answerability, audit or institutional supervision",core,independent audit,Monitoring may describe technical operations. Human oversight also concerns human agency.
+Accountability and Oversight,"Assignment of answerability, audit or institutional supervision",core,supervisory authority,Monitoring may describe technical operations. Human oversight also concerns human agency.
+Accountability and Oversight,"Assignment of answerability, audit or institutional supervision",extended,audit,Monitoring may describe technical operations. Human oversight also concerns human agency.
+Accountability and Oversight,"Assignment of answerability, audit or institutional supervision",extended,audits,Monitoring may describe technical operations. Human oversight also concerns human agency.
+Accountability and Oversight,"Assignment of answerability, audit or institutional supervision",extended,oversight,Monitoring may describe technical operations. Human oversight also concerns human agency.
+Accountability and Oversight,"Assignment of answerability, audit or institutional supervision",extended,accountable,Monitoring may describe technical operations. Human oversight also concerns human agency.
+Accountability and Oversight,"Assignment of answerability, audit or institutional supervision",extended,monitoring,Monitoring may describe technical operations. Human oversight also concerns human agency.
+Accountability and Oversight,"Assignment of answerability, audit or institutional supervision",extended,enforcement,Monitoring may describe technical operations. Human oversight also concerns human agency.
+Transparency and Disclosure,"Visibility, explanation, notification or marking of system use or outputs",core,transparency,Label terms can refer to training data. Reporting alone is excluded.
+Transparency and Disclosure,"Visibility, explanation, notification or marking of system use or outputs",core,explainability,Label terms can refer to training data. Reporting alone is excluded.
+Transparency and Disclosure,"Visibility, explanation, notification or marking of system use or outputs",core,disclosure,Label terms can refer to training data. Reporting alone is excluded.
+Transparency and Disclosure,"Visibility, explanation, notification or marking of system use or outputs",core,watermarking,Label terms can refer to training data. Reporting alone is excluded.
+Transparency and Disclosure,"Visibility, explanation, notification or marking of system use or outputs",core,explicit label,Label terms can refer to training data. Reporting alone is excluded.
+Transparency and Disclosure,"Visibility, explanation, notification or marking of system use or outputs",core,implicit label,Label terms can refer to training data. Reporting alone is excluded.
+Transparency and Disclosure,"Visibility, explanation, notification or marking of system use or outputs",extended,transparent,Label terms can refer to training data. Reporting alone is excluded.
+Transparency and Disclosure,"Visibility, explanation, notification or marking of system use or outputs",extended,disclose,Label terms can refer to training data. Reporting alone is excluded.
+Transparency and Disclosure,"Visibility, explanation, notification or marking of system use or outputs",extended,disclosed,Label terms can refer to training data. Reporting alone is excluded.
+Transparency and Disclosure,"Visibility, explanation, notification or marking of system use or outputs",extended,notification,Label terms can refer to training data. Reporting alone is excluded.
+Transparency and Disclosure,"Visibility, explanation, notification or marking of system use or outputs",extended,labelling,Label terms can refer to training data. Reporting alone is excluded.
+Transparency and Disclosure,"Visibility, explanation, notification or marking of system use or outputs",extended,labeling,Label terms can refer to training data. Reporting alone is excluded.
+Transparency and Disclosure,"Visibility, explanation, notification or marking of system use or outputs",extended,explanation,Label terms can refer to training data. Reporting alone is excluded.
+Innovation and Development,"Support for experimentation, research, capacity or investment",core,innovation,Development alone is excluded. Research may name an institution.
+Innovation and Development,"Support for experimentation, research, capacity or investment",core,regulatory sandbox,Development alone is excluded. Research may name an institution.
+Innovation and Development,"Support for experimentation, research, capacity or investment",core,regulatory sandboxes,Development alone is excluded. Research may name an institution.
+Innovation and Development,"Support for experimentation, research, capacity or investment",core,research and development,Development alone is excluded. Research may name an institution.
+Innovation and Development,"Support for experimentation, research, capacity or investment",extended,innovative,Development alone is excluded. Research may name an institution.
+Innovation and Development,"Support for experimentation, research, capacity or investment",extended,investment,Development alone is excluded. Research may name an institution.
+Innovation and Development,"Support for experimentation, research, capacity or investment",extended,investments,Development alone is excluded. Research may name an institution.
+Innovation and Development,"Support for experimentation, research, capacity or investment",extended,research,Development alone is excluded. Research may name an institution.
+Innovation and Development,"Support for experimentation, research, capacity or investment",extended,capacity building,Development alone is excluded. Research may name an institution.
+Human Agency,"Human intervention, choice, review or contestation of AI-mediated outcomes",core,human oversight,Human alone is excluded. Judicial review alone does not establish control over AI.
+Human Agency,"Human intervention, choice, review or contestation of AI-mediated outcomes",core,human intervention,Human alone is excluded. Judicial review alone does not establish control over AI.
+Human Agency,"Human intervention, choice, review or contestation of AI-mediated outcomes",core,human agency,Human alone is excluded. Judicial review alone does not establish control over AI.
+Human Agency,"Human intervention, choice, review or contestation of AI-mediated outcomes",core,human review,Human alone is excluded. Judicial review alone does not establish control over AI.
+Human Agency,"Human intervention, choice, review or contestation of AI-mediated outcomes",core,right to contest,Human alone is excluded. Judicial review alone does not establish control over AI.
+Human Agency,"Human intervention, choice, review or contestation of AI-mediated outcomes",extended,human control,Human alone is excluded. Judicial review alone does not establish control over AI.
+Human Agency,"Human intervention, choice, review or contestation of AI-mediated outcomes",extended,human supervision,Human alone is excluded. Judicial review alone does not establish control over AI.
+Human Agency,"Human intervention, choice, review or contestation of AI-mediated outcomes",extended,opt out,Human alone is excluded. Judicial review alone does not establish control over AI.
+Human Agency,"Human intervention, choice, review or contestation of AI-mediated outcomes",extended,contestability,Human alone is excluded. Judicial review alone does not establish control over AI.
+Human Agency,"Human intervention, choice, review or contestation of AI-mediated outcomes",extended,right to appeal,Human alone is excluded. Judicial review alone does not establish control over AI.

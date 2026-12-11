@@ -1,0 +1,9 @@
+metric,scope,length_measure,n,rho
+jaccard,English,words,91,0.8639453236262523
+jaccard,English,characters,91,0.8639453236262523
+tfidf,English,words,91,0.7463911755350903
+tfidf,English,characters,91,0.7463911755350903
+sbert,English,words,91,0.5177602874583214
+sbert,English,characters,91,0.5177602874583214
+sbert,All,words,153,0.6043083258786662
+sbert,All,characters,153,0.6043083258786662
