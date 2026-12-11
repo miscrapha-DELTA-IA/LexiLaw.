@@ -3,6 +3,16 @@
 <div align="center">
   <h2>LexiLaw</h2>
   <p><strong>Computational analysis of AI governance instruments</strong></p>
+  <p>
+    <a href="https://www.python.org/"><img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white"></a>
+    <a href="https://jupyter.org/"><img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&amp;logo=jupyter&amp;logoColor=white"></a>
+    <a href="https://scikit-learn.org/"><img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&amp;logo=scikitlearn&amp;logoColor=white"></a>
+    <a href="https://spacy.io/"><img alt="spaCy" src="https://img.shields.io/badge/spaCy-09A3D5?style=flat-square&amp;logo=spacy&amp;logoColor=white"></a>
+    <a href="https://sbert.net/"><img alt="Sentence-BERT" src="https://img.shields.io/badge/Sentence--BERT-55468A?style=flat-square"></a>
+    <a href="https://pytorch.org/"><img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&amp;logo=pytorch&amp;logoColor=white"></a>
+    <a href="https://networkx.org/"><img alt="NetworkX" src="https://img.shields.io/badge/NetworkX-277D7A?style=flat-square"></a>
+    <a href="https://matplotlib.org/"><img alt="Matplotlib" src="https://img.shields.io/badge/Matplotlib-475569?style=flat-square"></a>
+  </p>
   <p>Research artifact &nbsp;·&nbsp; 2021–2025 &nbsp;·&nbsp; Unpublished manuscript</p>
   <p>Raphael Di Giorgio · Aquiles Esau da Silva Reis · Rayele Moreira · Ariel Soares Teles</p>
   <p><em>Federal University of Delta do Parnaíba, Brazil</em></p>
